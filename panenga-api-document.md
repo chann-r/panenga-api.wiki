@@ -19,9 +19,9 @@ Response
             "panel_image": "https://file24-d.kuku.lu/files/20201226-0814_1e834f3d94c0baf3e5e914dd7135181e.jpg",
             "create_at": "2020-12-26T18:35:19Z"
         },
-        ...
-        ...
-        ...
+        .
+        .
+        .
         {
             "id": 6,
             "title": "福岡のどこか",
